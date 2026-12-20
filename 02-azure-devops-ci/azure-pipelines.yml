@@ -1,0 +1,21 @@
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+stages:
+  - stage: Build
+    displayName: 'Build and Test'
+    jobs:
+      - job: BuildJob
+        displayName: 'Build Application'
+        steps:
+          - script: dotnet restore
+            displayName: 'Restore Dependencies'
+
+          - script: dotnet build --no-restore
+            displayName: 'Build Application'
+
+          - script: dotnet test --no-build
+            displayName: 'Run Unit Tests'
