@@ -1,0 +1,23 @@
+project:
+  name: banking-app
+  environment: production
+  cloud: Azure
+  region: centralindia
+
+  virtualmachines:
+    - name: web-vm01
+      size: Standard_B2s
+      role: frontend
+
+    - name: web-vm02 
+      size: Standard_B2s
+      role: frontend
+
+    - name: db-vm01
+        size: Standard_D2s_v3
+        role: database
+        
+    database:
+      engine: mysql
+      port: 3306
+      backup: true
