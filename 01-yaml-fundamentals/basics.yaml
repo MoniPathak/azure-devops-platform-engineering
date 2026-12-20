@@ -1,0 +1,19 @@
+project:
+  name: banking-app
+  environment: development
+  cloud: Azure
+
+  virtual_machines:
+    - name: web-vm01
+      size: Standard_B2s
+      os: Linux
+
+    - name: web-vm02
+      size: Standard_B2s
+      os: Linux
+
+  technologies:
+    - Terraform
+    - Azure DevOps
+    - Docker
+    - Kubernetes
