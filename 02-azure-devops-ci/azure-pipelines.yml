@@ -14,7 +14,7 @@ stages:
           - script: dotnet restore 02-azure-devops-ci/WebApp/WebApp.csproj
             displayName: 'Restore Dependencies'
 
-          - script: dotnet build --no-restore
+          - script: dotnet build 02-azure-devops-ci/WebApp/WebApp.csproj --no-restore
             displayName: 'Build Application'
 
           - script: dotnet test --no-build
