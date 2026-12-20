@@ -1,0 +1,14 @@
+trigger:
+  main
+pool: 
+  vmimage: ubuntu-latest
+
+stage: 
+  - stage: Build
+    jobs:
+      - job: BuildJob
+        steps: 
+         - script: dotnet restore
+         - script: dotnet build
+         - script: dotnet test
+       
