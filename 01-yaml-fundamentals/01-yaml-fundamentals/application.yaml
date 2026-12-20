@@ -1,0 +1,9 @@
+application:
+  name: banking-app
+  environment: production
+  replicas: 3
+  enabled: true
+  description: |
+    Banking application running on Azure.
+    Deployed using Azure DevOps.
+    Managed using Kubernetes.
