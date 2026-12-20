@@ -11,6 +11,11 @@ stages:
       - job: BuildJob
         displayName: 'Build Application'
         steps:
+          - task: UseDotNet@2
+            displayName: 'Install .NET 8 SDK'
+            inputs:
+              packageType: 'sdk'
+              version: '8.0.x'
           - script: dotnet restore 02-azure-devops-ci/WebApp/WebApp.csproj
             displayName: 'Restore Dependencies'
 
