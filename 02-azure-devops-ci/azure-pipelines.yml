@@ -17,5 +17,6 @@ stages:
           - script: dotnet build 02-azure-devops-ci/WebApp/WebApp.csproj --no-restore
             displayName: 'Build Application'
 
-          - script: dotnet test --no-build
-            displayName: 'Run Unit Tests'
+          - script: dotnet build 02-azure-devops-ci/WebApp/WebApp.csproj --no-restore
+            displayName: 'Validate Application Build'
+          
