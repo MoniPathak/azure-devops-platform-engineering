@@ -1,9 +1,9 @@
 resource "azurerm_resource_group" "rg" {
-  name     = "rg-devops-day3"
-  location = "Central India"
+  name     = var.resource_group_name
+  location = var.location
 
   tags = {
-    environment = "dev"
+    environment = var.environment
     project     = "terraform-learning"
   }
 }
